@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Full-Stack Web Developer.bouteldja mohammed elamine mustapha">
+    <title>DevMustapha | Full-Stack Web Developer</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Inter:wght@300;400;600;700&family=Space+Mono&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">&lt;Dev<span>Mustapha</span>/&gt;</a>
+            
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <ul class="nav-menu">
+                <li><a href="#hero" class="nav-link" data-i18n="nav_home">Home</a></li>
+                <li><a href="#about" class="nav-link" data-i18n="nav_about">About Me</a></li>
+                <li><a href="#services" class="nav-link" data-i18n="nav_services">Services</a></li>
+                <li><a href="#portfolio" class="nav-link" data-i18n="nav_work">Portfolio</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn-cta" data-i18n="nav_contact">Contact Me</a>
+                
+                <button id="lang-switch" class="icon-btn" aria-label="Switch Language">
+                    <span class="current-lang">AR</span>
+                </button>
+                
+                <button id="theme-switch" class="icon-btn" aria-label="Switch Theme">
+                    <i class="fas fa-sun theme-icon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <header id="hero">
+        <div class="container hero-content">
+            <span class="hero-tag" data-i18n="hero_greeting">Hello, I am</span>
+            <h1 data-i18n="hero_title">Building Digital <br> <span class="highlight">Experiences</span> That Matter.</h1>
+            <p class="hero-bio" data-i18n="hero_desc">Senior Full-Stack Developer specializing in modern UI/UX, PHP architecture, and high-performance WordPress solutions.</p>
+            <div class="hero-btns">
+                <a href="#portfolio" class="btn btn-primary" data-i18n="btn_view_work">View My Work</a>
+                <a href="#contact" class="btn btn-outline" data-i18n="btn_contact">Contact Me</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="about_title">About Me</h2>
+                <p data-i18n="about_subtitle">My Professional Journey</p>
+            </div>
+            
+            <div class="about-grid-photo">
+                <div class="about-photo-wrapper">
+                    <img src="assets/images/profile.jpg" alt="Profile Photo" class="profile-img">
+                    <div class="photo-frame"></div>
+                </div>
+
+                <div class="about-text-content">
+                    <h3 data-i18n="about_headline">Bridging the gap between design and logic.</h3>
+                    <p data-i18n="about_bio">With over 3 years of experience, I don't just write code; I solve problems. My approach combines clean, efficient back-end logic with pixel-perfect front-end design.</p>
+                    
+                    <div class="skills-wrap">
+                        <h4 data-i18n="tech_stack">Tech Stack</h4>
+                        <div class="skills-badges">
+                            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+                            <span>PHP 8</span><span>WordPress</span><span>MySQL</span>
+                        </div>
+                    </div>
+
+                    <div class="mini-timeline">
+                        <div class="timeline-item">
+                            <span class="date">2022 - Present</span>
+                            <h4 data-i18n="exp_1_role">Senior Full-Stack Dev</h4>
+                            <p data-i18n="exp_1_comp">TechSolutions Inc.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="date">2024 - Present</span>
+                            <h4 data-i18n="exp_2_role">WordPress Developer</h4>
+                            <p data-i18n="exp_2_comp">Creative Agency</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="section-padding bg-dark">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="services_title">My Services</h2>
+                <p data-i18n="services_subtitle">What I Bring to the Table</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-code"></i>
+                    <h3 data-i18n="srv_1_title">Custom Development</h3>
+                    <p data-i18n="srv_1_desc">Clean, semantic HTML/CSS/JS websites optimized for speed.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fab fa-wordpress"></i>
+                    <h3 data-i18n="srv_2_title">WordPress</h3>
+                    <p data-i18n="srv_2_desc">Custom themes, plugins, and headless architectures.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-server"></i>
+                    <h3 data-i18n="srv_3_title">PHP Backend</h3>
+                    <p data-i18n="srv_3_desc">Secure, scalable backend systems and API integrations.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-paint-brush"></i>
+                    <h3 data-i18n="srv_4_title">UI/UX Design</h3>
+                    <p data-i18n="srv_4_desc">Translating designs into responsive web interfaces.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="work_title">Selected Works</h2>
+                <p data-i18n="work_subtitle">Recent Projects</p>
+            </div>
+            
+            <div class="portfolio-slider-wrapper">
+                <button class="slider-arrow prev-btn" id="proj-prev" aria-label="Previous Project"><i class="fas fa-chevron-left"></i></button>
+                <button class="slider-arrow next-btn" id="proj-next" aria-label="Next Project"><i class="fas fa-chevron-right"></i></button>
+
+                <div class="portfolio-track-container">
+                    <div class="portfolio-track">
+                        
+                        <div class="project-card">
+                            <div class="project-img">
+                                <img src="assets/images/project1.jpg" alt="Project 1">
+                            </div>
+                            <div class="project-info">
+                                <span class="category">HTML,CSS,JS,PHP</span>
+                                <h3 data-i18n="prj_1_title">Coffee Shop Website</h3>
+                                <p data-i18n="prj_1_desc">Modern coffee website built with HTML, CSS, JS, PHP.</p>
+                                <a href="https://devmustapha.gt.tc/?i=1#" target="_blank" class="project-link" data-i18n="view_project">View Project <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+
+                        <div class="project-card">
+                            <div class="project-img">
+                                <img src="assets/images/project2.jpg" alt="Project 2">
+                            </div>
+                            <div class="project-info">
+                                <span class="category">WordPress</span>
+                                <h3 data-i18n="prj_2_title">Task Dashboard</h3>
+                                <p data-i18n="prj_2_desc">PHP/MySQL backend with a dynamic JS frontend.</p>
+                                <a href="#" class="project-link" data-i18n="view_project">View Project <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+
+                        <div class="project-card">
+                            <div class="project-img">
+                                <img src="assets/images/project3.jpg" alt="Project 3">
+                            </div>
+                            <div class="project-info">
+                                <span class="category">PHP</span>
+                                <h3 data-i18n="prj_3_title">Corporate Site</h3>
+                                <p data-i18n="prj_3_desc">Custom block-based theme development.</p>
+                                <a href="https://filsinternational.com/" target="_blank" class="project-link" data-i18n="view_project">View Project <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+
+                        <div class="project-card">
+                            <div class="project-img">
+                                <img src="assets/images/project4.jpg" alt="Project 4">
+                            </div>
+                            <div class="project-info">
+                                <span class="category">WooCommerce</span>
+                                <h3>DigitPrime Bookstore</h3>
+                                <p>WordPress WooCommerce bookstore for online book sales.</p>
+                                <a href="https://digitprime.is-best.net/" target="_blank" class="project-link" data-i18n="view_project">View Project <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="section-padding bg-dark">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="test_title">Client Testimonials</h2>
+                <p data-i18n="test_subtitle">Trusted by Professionals</p>
+            </div>
+            
+            <div class="testimonial-slider-container">
+                <i class="fas fa-quote-left quote-icon"></i>
+                <div class="testimonial-track">
+                    <div class="testimonial-slide">
+                        <p class="review-text" data-i18n="test_1_text">"One of the most talented developers I've worked with. The attention to detail and code quality is unmatched."</p>
+                        <div class="client-info">
+                            <div class="client-img"><i class="fas fa-user-tie"></i></div>
+                            <div>
+                                <h4>Sarah Jenkins</h4>
+                                <span data-i18n="test_1_role">CEO, TechStart</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <p class="review-text" data-i18n="test_2_text">"Exceptional work on our custom WordPress theme. Pixel-perfect and responsive."</p>
+                        <div class="client-info">
+                            <div class="client-img"><i class="fas fa-user-circle"></i></div>
+                            <div>
+                                <h4>David Ross</h4>
+                                <span data-i18n="test_2_role">Manager, Creative Agency</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <p class="review-text" data-i18n="test_3_text">"The PHP API integration was secure and well-documented. Highly recommended."</p>
+                        <div class="client-info">
+                            <div class="client-img"><i class="fas fa-user-astronaut"></i></div>
+                            <div>
+                                <h4>Emily Chen</h4>
+                                <span data-i18n="test_3_role">CTO, FinTech Solutions</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-dots"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2 data-i18n="contact_title">Get In Touch</h2>
+                    <p data-i18n="contact_desc">Have a project in mind? Let's build something great together.</p>
+                    <ul class="contact-details">
+                        <li><i class="fas fa-envelope"></i> mstphbtldj@gmail.com</li>
+                        <li><i class="fas fa-phone"></i> +213 557-885-360</li>
+                        <li><i class="fas fa-map-marker-alt"></i> <span data-i18n="location">Mascara, ALG</span></li>
+                    </ul>
+                </div>
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" required placeholder="Name">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required placeholder="Email">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" required placeholder="Message"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" data-i18n="btn_send">Send Message</button>
+                    <div id="formResponse"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="https://github.com/Mustaphox"target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://t.me/+213665309431"target="_blank"><i class="fab fa-telegram"></i></a>
+                <a href="https://wa.me/213665309431"target="_blank"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://x.com/mustaphaa_89201"target="_blank"><i class="fab fa-twitter"></i></a>
+            </div>
+            <p>&copy; 2025 DevMustapha. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
